@@ -1,4 +1,5 @@
 '''
+
 Leetcode 2256 Minimum Average Difference
 
 You are given a 0-indexed integer array nums of length n.
